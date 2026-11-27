@@ -106,10 +106,6 @@ PhpStorm · WebStorm · IntelliJ IDEA · PyCharm · GoLand · RubyMine · CLion 
 
 Found a color that looks off? [Open an issue](https://github.com/yunusekim/material-multi-themes/issues) with a screenshot, the theme name and the language you were using.
 
-## Credits
-
-Several themes are inspired by well-known color schemes: One Dark, Dracula, Monokai, Night Owl, Moonlight, Solarized, SynthWave '84, Arc and the Material Theme family. The palettes here are original variations, not copies. Spacegray is based on [Base16 Ocean](https://github.com/chriskempson/base16).
-
 ## License
 
 [MIT](LICENSE) © Yunus Ekim
