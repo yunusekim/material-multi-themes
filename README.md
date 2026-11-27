@@ -102,18 +102,6 @@ Diffs, VCS status, inspections, search results, inlay hints, the debugger and th
 
 PhpStorm · WebStorm · IntelliJ IDEA · PyCharm · GoLand · RubyMine · CLion · Rider · DataGrip · RustRover · Android Studio
 
-## Building from source
-
-```shell
-git clone https://github.com/yunusekim/material-multi-themes.git
-cd material-multi-themes
-
-./gradlew runIde        # try the themes in a sandbox IDE
-./gradlew buildPlugin   # build/distributions/material-multi-themes-<version>.zip
-```
-
-Theme files live in [`src/main/resources/themes`](src/main/resources/themes), the switcher in [`src/main/java`](src/main/java).
-
 ## Contributing
 
 Found a color that looks off? [Open an issue](https://github.com/yunusekim/material-multi-themes/issues) with a screenshot, the theme name and the language you were using.
